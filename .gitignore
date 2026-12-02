@@ -1,0 +1,16 @@
+# Salesforce CLI local state
+.sf/
+.sfdx/
+.localdevserver/
+
+# Node
+node_modules/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
