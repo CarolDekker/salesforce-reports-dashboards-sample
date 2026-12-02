@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requester__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>User who requested the finance review.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>User who requested the finance review.</inlineHelpText>
+    <label>Requester</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>FinanceRequests</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

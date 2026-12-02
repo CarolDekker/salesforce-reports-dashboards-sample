@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PurchaseStatus__c</fullName>
+    <description>Purchase activity classification of the account.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Purchase activity classification of the account.</inlineHelpText>
+    <label>Purchase Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Never Purchased</fullName>
+                <default>false</default>
+                <label>Never Purchased</label>
+            </value>
+            <value>
+                <fullName>Active Buyer</fullName>
+                <default>false</default>
+                <label>Active Buyer</label>
+            </value>
+            <value>
+                <fullName>At Risk</fullName>
+                <default>false</default>
+                <label>At Risk</label>
+            </value>
+            <value>
+                <fullName>Inactive Buyer</fullName>
+                <default>false</default>
+                <label>Inactive Buyer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MissingIntegrationFields__c</fullName>
+    <description>Comma-separated list of fields required by the ERP that are still blank.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Comma-separated list of fields required by the ERP that are still blank.</inlineHelpText>
+    <label>Missing Integration Fields</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
