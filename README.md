@@ -110,7 +110,3 @@ To rebuild the XML before deploying (Windows PowerShell 5.1 or PowerShell 7):
 - **Folder sharing.** Report and dashboard folders are shared with the `FinanceTeam` and `SalesManagement` public groups. Add users or roles to these groups after the deployment.
 - **Active and inactive accounts.** `AllActiveAccounts` and `AllInactiveAccounts` split accounts by the `TaxIncentiveActive__c` checkbox. If you prefer a purchase-based definition, change the filter in `generate-reports.ps1` to `ACCOUNT.DaysSinceLastPurchase__c` and regenerate.
 - **Column prefixes.** Most committed reports reference custom fields as `Account.Field__c` and `Case.Field__c`; the generators write `ACCOUNT.Field__c` and `CASE.Field__c`. Salesforce accepts both.
-
-## License
-
-[MIT](LICENSE)

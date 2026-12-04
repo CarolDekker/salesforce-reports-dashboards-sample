@@ -110,7 +110,3 @@ Para reconstruir o XML antes de implantar (Windows PowerShell 5.1 ou PowerShell 
 - **Compartilhamento das pastas.** As pastas são compartilhadas com os grupos públicos `FinanceTeam` e `SalesManagement`. Inclua usuários ou papéis nesses grupos depois da implantação.
 - **Critério de conta ativa.** `AllActiveAccounts` e `AllInactiveAccounts` separam as contas pela caixa de seleção `TaxIncentiveActive__c`. Se preferir um critério baseado em compras, troque o filtro em `generate-reports.ps1` para `ACCOUNT.DaysSinceLastPurchase__c` e gere de novo.
 - **Prefixo das colunas.** A maioria dos relatórios versionados referencia os campos como `Account.Field__c` e `Case.Field__c`; os geradores gravam `ACCOUNT.Field__c` e `CASE.Field__c`. O Salesforce aceita as duas formas.
-
-## Licença
-
-[MIT](LICENSE)
